@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "ce9d",
+      "name": "manish",
+      "email": "manish@gmail.com",
+      "password": "manish03",
+      "profileImage": "file:///data/user/0/com.myapp/cache/rn_image_picker_lib_temp_8261a47b-44f2-4166-8bd6-e47435a191a5.jpg"
+    },
+    {
+      "id": "298e",
+      "name": "shivam",
+      "email": "shivam@gmail.com",
+      "password": "manish03",
+      "profileImage": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "a9ac",
+      "userId": "ce9d",
+      "title": "dffdsf",
+      "description": "dsfdsfdsf",
+      "dueDate": "2026-01-10",
+      "priority": "Medium",
+      "status": "completed",
+      "notes": "dsfdsf"
+    }
+  ]
+}
